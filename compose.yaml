@@ -6,4 +6,4 @@ services:
     environment:
       - METHOD=aes-256-gcm
       - PASSWORD=${PASSWORD}
-    restart: always
+    restart: unless_stopped
